@@ -1,5 +1,5 @@
 # Thompson Sampling Article
-This repository contains the code and analysis supporting our scientific article "Optimization and Benchmarking of Thompson Sampling Algorithm for Exploration of Ultra-Large Chemical Compound Spaces".
+This repository contains the code and analysis supporting our scientific article "Demonstrating the Effectiveness of Thompson Sampling for Multi-Reaction Combinatorial Chemical Compound Spaces at the Billion-Molecule Scale".
 
 ![Abstract](img/png/Abstract_TS.png)
 
