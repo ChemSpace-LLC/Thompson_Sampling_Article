@@ -1,2 +1,40 @@
-data/*
-data.tar.gz
+# Byte-compiled files
+__pycache__/
+*.py[cod]
+
+# Results and raw data
+**/*.smi
+**/*.csv
+**/*.json
+**/*.out
+data_backup/
+data/
+logs/
+jobs/
+stats/
+# models/
+# projects/
+lightning_logs/
+csv_stats/
+picture_reports/
+
+# Logs
+*.log
+
+# Tests, coverage and linters
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environments and secrets
+.env
+.venv
+env/
+venv/
+ENV/
