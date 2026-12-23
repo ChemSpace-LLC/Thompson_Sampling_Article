@@ -7,11 +7,11 @@ This repository contains the code and analysis supporting our scientific article
 
 ## Abstract
 
-Make-on-demand chemical libraries now span trillions of synthetically accessible molecules, rendering exhaustive virtual screening computationally intractable. Thompson Sampling offers a principled probabilistic alternative, yet its effectiveness in multi-reaction combinatorial spaces at the billion-molecule scale has not been systematically established. Herein, we deploy Thompson Sampling on Chemspace Freedom Space 3.0 (9.4 billion molecules)1 and Enamine REAL Space (version 2025.1, 70.6 billion molecules)2, and introduce a parallel load-balancing strategy that mitigates the workload heterogeneity inherent in multi-reaction synthon-based spaces, thereby reducing the simulated makespan by up to 24-fold at 200 cores. 
+Make-on-demand chemical libraries now span trillions of synthetically accessible molecules, rendering exhaustive virtual screening computationally intractable. Thompson Sampling offers a principled probabilistic alternative, yet its effectiveness in multi-reaction combinatorial spaces at the billion-molecule scale has not been systematically established. Herein, we deploy Thompson Sampling on Chemspace Freedom Space 3.0 (9.4 billion molecules) and Enamine REAL Space (version 2025.1, 70.6 billion molecules), and introduce a parallel load-balancing strategy that mitigates the workload heterogeneity inherent in multi-reaction synthon-based spaces, thereby reducing the simulated makespan by up to 24-fold at 200 cores. 
 
 Across regression and classification scoring functions, the algorithm consistently recovers more than 98% of top-scoring molecules by evaluating only 0.1% of the compound space. In a virtual screening simulation using the Enamine REAL Space, Thompson Sampling identified 11.9 times more high-probability hits than random enumeration of 5 billion compounds, and under an equal evaluation budget of 70.6 million molecules, it achieved an 843-fold higher virtual hit rate. Distributional analysis further demonstrates that the Search stage actively enriches the sampled population toward desired physicochemical properties, as shown by cLogP and molecular weight. These results establish Thompson Sampling as a practical, model-agnostic framework for next-generation virtual screening pipelines operating at the billion-molecule scale.
 
-The article is published at `doi`: [doi.org/PLACEHOLDER](doi.org/PLACEHOLDER)
+**The manuscript is currently under revision. The doi will be available once it is published.**
 
 ## Files navigation 🧭
 
@@ -111,22 +111,25 @@ nohup python src/ts_parallel_run.py --num_processes 7 --order data/processed_syn
 
 If you use this code or data in your research, please cite our paper:
 
-> Zhadovets et al. (2027). *Demonstrating the Effectiveness of Thompson Sampling for Multi-Reaction Combinatorial Chemical Compound Spaces at the Billion-Molecule Scale*. doi: [doi.org/PLACEHOLDER](doi.org/PLACEHOLDER)
+> Zhadovets et al. Demonstrating the Effectiveness of Thompson Sampling for Multi-Reaction Combinatorial Chemical Compound Spaces at the Billion-Molecule Scale. Manuscript under revision, 2027.
 
 ```bibtex
-@article{PLACEHOLDER,
-  title   = {Demonstrating the Effectiveness of Thompson Sampling for Multi-Reaction Combinatorial Chemical Compound Spaces at the Billion-Molecule Scale},
-  author  = {Zhadovets, et al.},
-  journal = {PLACEHOLDER},
-  year    = {2027},
-  doi     = {PLACEHOLDER}
+@unpublished{zhadovets_thompson_sampling,
+  title  = {Demonstrating the Effectiveness of {Thompson} Sampling for Multi-Reaction Combinatorial Chemical Compound Spaces at the Billion-Molecule Scale},
+  author = {Zhadovets, Oleksandr and others},
+  note   = {Manuscript under revision},
+  year   = {2027}
 }
 ```
 
 ## Acknowledgments
 
-This repo is based on a code by:
->Klarich et al. (2024) *Thompson SamplingAn Efficient Method for Searching Ultralarge Synthesis on Demand Databases*. doi: [doi.org/10.1021/acs.jcim.3c01790](https://doi.org/10.1021/acs.jcim.3c01790), GitHub: [github.com/PatWalters/TS/tree/main](https://github.com/PatWalters/TS/tree/main).
+This repo is based on the code by:
+>Klarich et al. (2024) *Thompson Sampling─An Efficient Method for Searching Ultralarge Synthesis on Demand Databases*. doi: [doi.org/10.1021/acs.jcim.3c01790](https://doi.org/10.1021/acs.jcim.3c01790), GitHub: [github.com/PatWalters/TS/tree/main](https://github.com/PatWalters/TS/tree/main).
+
+## License
+The code in this repository is released under the MIT License (see [LICENSE](LICENSE)).
+The license covers the code only. Chemspace Freedom Space and Enamine REAL Space data are not covered and are subject to their providers' terms. The spaces can be obtained directly from the corresponding companies to reproduce the experiments.
 
 ## Tips 💡
 
