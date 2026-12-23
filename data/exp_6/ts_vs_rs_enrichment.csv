@@ -1,0 +1,13 @@
+threshold,Comparison,Enrichment
+0.5,Thompson Sampling 70.6M to Random Search 5B,2.7679907175195804
+0.65,Thompson Sampling 70.6M to Random Search 5B,4.464866884760041
+0.8,Thompson Sampling 70.6M to Random Search 5B,6.408993144859197
+0.9,Thompson Sampling 70.6M to Random Search 5B,7.871498169121494
+0.95,Thompson Sampling 70.6M to Random Search 5B,9.012169144740614
+0.99,Thompson Sampling 70.6M to Random Search 5B,11.888011657749358
+0.5,Thompson Sampling 70.6M to Random Search 70.6M,196.1422311959452
+0.65,Thompson Sampling 70.6M to Random Search 70.6M,316.38651997976734
+0.8,Thompson Sampling 70.6M to Random Search 70.6M,454.1500261198903
+0.9,Thompson Sampling 70.6M to Random Search 70.6M,557.8146493970522
+0.95,Thompson Sampling 70.6M to Random Search 70.6M,638.6961167971102
+0.99,Thompson Sampling 70.6M to Random Search 70.6M,842.8481110254434
