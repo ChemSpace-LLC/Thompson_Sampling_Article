@@ -27,12 +27,20 @@ Across regression and classification scoring functions, the algorithm consistent
 │   ├── ts_utils.py            # Secondary functions to keep the main code smooth
 │   ├── thompson_sampling.py   # ThompsonSampling class: runs the sampling
 │   ├── ts_logger.py           # Logger class
-│   ├── datasets.py            # Environment setup support
-│   └── UI/
-│       ├── config_overlord.py # TUI to create a config and establish a project
-│       └── ui_utils.py        # UI support
-├── tests/                     # Unit and end-to-end tests (python tests/test_<name>.py)
-└── space_processing.ipynb     # Data preprocessing
+│   └── datasets.py            # Environment setup support (chemprop helper)
+├── notebook/
+│   ├── space_processing.ipynb # Data preprocessing
+│   └── graph_builder.ipynb    # Figures of the article
+├── models/
+│   ├── HIV/HIV_model.pt       # Pretrained HIV model
+│   └── PIK3CA/PIK3CA_model.pt # Pretrained PIK3CA model
+├── img/
+│   ├── png/                   # Article figures (png)
+│   └── eps/                   # Article figures (eps)
+├── data/                      # Results of experiments 1-6
+├── environment.yml            # Conda environment (ts_env)
+├── .env.example               # Template of environment variables
+└── LICENSE
 ```
 
 ## Environment
